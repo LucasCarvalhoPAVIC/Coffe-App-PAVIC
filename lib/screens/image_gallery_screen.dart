@@ -80,7 +80,7 @@ class _ImageGalleryScreenState extends State<ImageGalleryScreen> {
 
     final request = http.MultipartRequest(
       'POST',
-      Uri.parse('http://192.168.0.31:5000/diagnose'), // URL do servidor
+      Uri.parse('https://seu-servidor/diagnose'), // URL do servidor
     );
     request.files.add(await http.MultipartFile.fromPath('image', _selectedImage!.path));
 
